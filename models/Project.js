@@ -21,7 +21,7 @@ const ProjectSchema = new mongoose.Schema(
     },
     repoUrl: {
       type: String,
-      required: true,
+      default: "",
     },
     deployUrl: {
       type: String,
