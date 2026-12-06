@@ -217,6 +217,28 @@ export default function FamicomRackPortfolio() {
                         Next.js + MongoDB
                       </span>
                     </div>
+
+                    {/* GitHub & Vercel 바로가기 버튼 */}
+                    <div className="pt-2 border-t border-[#2D1B18]/20 grid grid-cols-2 gap-1.5">
+                      <a
+                        href="https://github.com/mikeseowoncho"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="border-2 border-[#2D1B18] bg-[#2D1B18] hover:bg-black text-[#F0ECE3] py-1.5 px-2 rounded flex items-center justify-between text-[10px] font-black shadow-[2px_2px_0px_0px_#8D1426] transition"
+                      >
+                        <span>GITHUB</span>
+                        <span>↗</span>
+                      </a>
+                      <a
+                        href="https://web-server-portfolio.vercel.app"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="border-2 border-[#2D1B18] bg-[#E7C77E] hover:bg-[#F3C444] text-[#2D1B18] py-1.5 px-2 rounded flex items-center justify-between text-[10px] font-black shadow-[2px_2px_0px_0px_#2D1B18] transition"
+                      >
+                        <span>VERCEL</span>
+                        <span>▶</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
 
