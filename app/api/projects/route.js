@@ -134,9 +134,9 @@ export async function DELETE(request) {
       { status: 200 },
     );
   } catch (error) {
-    console.error("=== MONGODB DELETE ERROR ===", error);
+    console.error("=== MONGODB POST ERROR ===", error);
     return NextResponse.json(
-      { error: "카트리지 삭제 중 서버 오류가 발생했습니다." },
+      { error: `${error.name}: ${error.message}` },
       { status: 500 },
     );
   }
